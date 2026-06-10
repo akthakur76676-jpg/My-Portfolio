@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anant Kumar Thakur | Portfolio</title>
+  <style>
+    /* ===== Global Styles ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 100;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00c6ff;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 100px 20px 50px;
+    }
+
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 4px solid rgba(255,255,255,0.2);
+      margin-bottom: 20px;
+      object-fit: cover;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .hero h3 {
+      font-weight: 400;
+      color: #aaa;
+    }
+
+    /* ===== Section Styling ===== */
+    section {
+      padding: 100px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2.section-title {
+      font-size: 2rem;
+      margin-bottom: 40px;
+      text-align: center;
+      position: relative;
+    }
+
+    h2.section-title::after {
+      content: '';
+      width: 60px;
+      height: 4px;
+      background: #00c6ff;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 20px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-10px);
+    }
+
+    /* ===== About Section ===== */
+    #about p {
+      line-height: 1.8;
+      font-size: 1.05rem;
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    /* ===== Skills Section ===== */
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+    }
+
+    .skill {
+      text-align: center;
+      padding: 20px;
+      border-radius: 15px;
+      background: rgba(255, 255, 255, 0.05);
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    /* ===== Projects Section ===== */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    /* ===== Contact Section ===== */
+    .contact-info {
+      text-align: center;
+      line-height: 2;
+    }
+
+    .contact-info a {
+      color: #00c6ff;
+      text-decoration: none;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(8px);
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    /* ===== Animations ===== */
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(40px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .animate {
+      animation: fadeInUp 1s ease forwards;
+      opacity: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <h1>Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero">
+    <img src="Assets/profile pic.jpg" alt="Anant Kumar Thakur" class="profile-pic">
+    <h2>Anant Kumar Thakur</h2>
+    <h3>CSE Student | Developer | Innovator</h3>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="animate">
+    <h2 class="section-title">About Me</h2>
+    <div class="glass-card">
+      <p>
+        I'm a final-year Computer Science and Engineering student at SETGOI, passionate about technology and innovation. 
+        Skilled in Java, C++, Kotlin, HTML, CSS, JavaScript, and SQL. 
+        I love building efficient solutions in algorithms, data structures, OS, AI, and Automata. 
+        Always eager to contribute to impactful projects and push creative boundaries.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Skills Section ===== -->
+  <section id="skills" class="animate">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-container">
+      <div class="skill">Java</div>
+      <div class="skill">C++</div>
+      <div class="skill">Kotlin</div>
+      <div class="skill">Android Development</div>
+      <div class="skill">SQL</div>
+      <div class="skill">HTML/CSS/JS</div>
+      <div class="skill">DSA</div>
+      <div class="skill">3D Modelling</div>
+      <div class="skill">Animation</div>
+
+    </div>
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+  <section id="projects" class="animate">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+      <div class="glass-card">
+        <h3>Tic Tac Toe Game</h3>
+        <p>
+          Developed a fully functional 2-player Tic Tac Toe game using Java Android Studio & XML.
+          Implemented game logic, UI, and win-condition checks. Focused on clean code and interactive design.
+        </p>
+      </div>
+      <!-- Add more project cards if needed -->
+    </div>
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact" class="animate">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-info glass-card">
+      <p>📞 7667694340</p>
+      <p>📧 <a href="mailto:Akthakur7676@gmail.com">Akthakur7676@gmail.com</a></p>
+      <p>📍 Dhanbad, India</p>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    © 2025 Anant Kumar Thakur. All Rights Reserved.
+  </footer>
+
+  <script>
+    // Scroll animation
+    const elements = document.querySelectorAll(".animate");
+    window.addEventListener("scroll", () => {
+      elements.forEach(el => {
+        const pos = el.getBoundingClientRect().top;
+        if (pos < window.innerHeight - 100) {
+          el.style.opacity = "1";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
